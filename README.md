@@ -12,7 +12,7 @@
 - 🌱 I’m learning **Advanced MERN Stack & System Design**
 - 💡 Interested in **Web Development, UI/UX & Problem Solving**
 - 🎯 Goal: Become a **Top Full Stack Developer**
-- 📫 Reach me at: **your-email@example.com**
+- 📫 Reach me at: **qureshiafrin95@gmail.com**
 
 ---
 
